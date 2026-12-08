@@ -103,6 +103,10 @@ name = "mock_stock"
 required-features = ["mod-stock", "mod-news"]
 
 [[test]]
+name = "mock_pagination"
+required-features = ["mod-stock"]
+
+[[test]]
 name = "index"
 required-features = ["mod-index"]
 
